@@ -4,16 +4,15 @@
 #announce: #LinObhodESPD©
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LOESPD© обновлена 2026-11-30 01:35:32
+vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LOESPD© обновлена 2026-11-30 07:02:45
 vless://about@1.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=about.lso#подписка #LOESPD© ЭТО: подписка с конфигами для ESPD
-vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LOESPD© Всего конфигов: 6
-vless://vless@vless.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vless.about.lso#Подписка #LOESPD© Vless: 6
+vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LOESPD© Всего конфигов: 5
+vless://vless@vless.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vless.about.lso#Подписка #LOESPD© Vless: 5
 trojan://trojan@trojan.about.lso:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=trojan.lso#Подписка #LOESPD© Trojan: 0
 hysteria2://hy2@hy2.about.lso:443?security=tls&obfs=salamander&obfs-password=hy2&insecure=0&mport=67%2C%201488%2C%2069%2C%2052%2C%2042%2C%201337%2C%20228%2C%2025&sni=hy2.lso#Подписка #LOESPD© Hy2: 0
 vless://vmess@vmess.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vmess.about.lso#Подписка #LOESPD© Vmess: 0
 vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=qq&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&spx=%2F&type=raw#Russia | max.ru | RAW [#LOESPD - #LinSpisokObhod]
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&path=%2F&encryption=none#Russia | max.ru | TCP [#LOESPD - #LinSpisokObhod]
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&type=tcp&packetEncoding=none&sni=max.ru&fp=chrome&sid=4b198dc3bfffb7af&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&encryption=none#Russia | max.ru | TCP [#LOESPD - #LinSpisokObhod]
-vless://6a251a93-8eee-43b5-92ed-ecadedcfd0a8@213.165.39.134:443?encryption=none&flow=xtls-rprx-vision&pbk=Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s&security=reality&sid=6f3332a09b0ab6d1&sni=platform-api.max.ru&type=tcp&fp=chrome#The Netherlands | platform-api.max.ru | TCP [#LOESPD - #LinSpisokObhod]
-vless://b47f3e9d-7b0a-40fe-b650-1201ab6d1ebe@193.124.125.171:3443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api-maps.yandex.ru&fp=firefox&pbk=KH6R_C4Hma_ipb2Di1O-IHMdfCzwkdyRyr66N55gVgI&type=tcp#Russia | api-maps.yandex.ru | TCP [#LOESPD - #LinSpisokObhod]
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=%2F&encryption=none#Russia | max.ru | TCP [#LOESPD - #LinSpisokObhod]
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&sid=4b198dc3bfffb7af&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=%2F&encryption=none#Russia | max.ru | TCP [#LOESPD - #LinSpisokObhod]
+vless://35dc3ea6-2cdf-4f6e-95ea-ce786ac2947a@vsts.yandex-app.net:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api-maps.yandex.ru&pbk=pbLP4dV9Nx4aHWf35QFadbjOCdP_klwS9fvKSszlr3Q&sid=926b123d&fp=firefox&type=tcp#unknown | api-maps.yandex.ru | TCP [#LOESPD - #LinSpisokObhod]
 vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@188.225.83.89:443?encryption=none&type=tcp&security=reality&sni=max.ru&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=hellofirefox_120#Russia | max.ru | TCP [#LOESPD - #LinSpisokObhod]
