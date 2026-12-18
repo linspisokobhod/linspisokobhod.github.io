@@ -2,25 +2,25 @@
 
 ## 📅 Время последнего сбора
 
-`2026-12-18 19:44:20 (UTC+3)`
+`2026-12-19 00:00:01 (UTC+3)`
 
 ## 📊 Статистика
 
 | Файл | Количество |
 |------|------------|
-| 📁 ALL.txt / ALL.64.txt | `482` |
-| 📱 LTE.txt / LTE.64.txt | `35` |
-| 📶 WIFI.txt / WIFI.64.txt | `447` |
-| 🏫 LinObhodESPD.txt / LinObhodESPD.64.txt | `1` |
+| 📁 ALL.txt / ALL.64.txt | `504` |
+| 📱 LTE.txt / LTE.64.txt | `29` |
+| 📶 WIFI.txt / WIFI.64.txt | `475` |
+| 🏫 LinObhodESPD.txt / LinObhodESPD.64.txt | `2` |
 
 ## 📡 Протоколы
 
 | Протокол | Количество |
 |----------|------------|
-| 🔗 VLESS | `457` |
+| 🔗 VLESS | `474` |
 | 📦 VMess | `0` |
-| 🛡️ Trojan | `15` |
-| ⚡ Hysteria2 | `10` |
+| 🛡️ Trojan | `17` |
+| ⚡ Hysteria2 | `13` |
 
 ## 🗂️ Логика WIFI.txt
 
