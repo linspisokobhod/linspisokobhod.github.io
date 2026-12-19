@@ -4,12 +4,13 @@
 #announce: #LinObhodESPD©
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LOESPD© обновлена 2026-12-19 03:19:33
+vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LOESPD© обновлена 2026-12-19 08:38:48
 vless://about@1.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=about.lso#подписка #LOESPD© ЭТО: подписка с конфигами для ESPD
-vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LOESPD© Всего конфигов: 2
-vless://vless@vless.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vless.about.lso#Подписка #LOESPD© Vless: 2
+vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LOESPD© Всего конфигов: 3
+vless://vless@vless.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vless.about.lso#Подписка #LOESPD© Vless: 3
 trojan://trojan@trojan.about.lso:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=trojan.lso#Подписка #LOESPD© Trojan: 0
 hysteria2://hy2@hy2.about.lso:443?security=tls&obfs=salamander&obfs-password=hy2&insecure=0&mport=67%2C%201488%2C%2069%2C%2052%2C%2042%2C%201337%2C%20228%2C%2025&sni=hy2.lso#Подписка #LOESPD© Hy2: 0
 vless://vmess@vmess.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vmess.about.lso#Подписка #LOESPD© Vmess: 0
 vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@85.192.27.148:4443?security=reality&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c&fp=safari&encryption=none&type=tcp#Austria | api-maps.yandex.ru | TCP [#LOESPD - #LinSpisokObhod]
-vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&type=raw&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c&fp=chrome&encryption=none#Russia | api-maps.yandex.ru | RAW [#LOESPD - #LinSpisokObhod]
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@92.246.136.21:4443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&fp=firefox&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&sid=3f645109a2aeec5c#Germany | api-maps.yandex.ru | TCP [#LOESPD - #LinSpisokObhod]
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#Russia | api-maps.yandex.ru | TCP [#LOESPD - #LinSpisokObhod]
