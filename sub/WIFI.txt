@@ -4,16 +4,20 @@
 #announce: #LSO© WIFI
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LSO© обновлена 2026-12-23 00:16:59
+vless://update@update.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=update.lso#подписка #LSO© обновлена 2026-12-23 04:37:06
 vless://about@1.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=about.lso#подписка #LSO© ЭТО: подписка с конфигами для WIFI
 vless://about2@2.about.lso:443?security=none&encryption=none&headerType=none&type=tcp#и обхода блокировок РКН
-vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LSO© Всего конфигов: 18
+vless://all@all.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=all.lso#Подписка #LSO© Всего конфигов: 22
 vless://vless@vless.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vless.about.lso#Подписка #LSO© Vless: 0
 trojan://trojan@trojan.about.lso:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=trojan.lso#Подписка #LSO© Trojan: 10
-hysteria2://hy2@hy2.about.lso:443?security=tls&obfs=salamander&obfs-password=hy2&insecure=0&mport=67%2C%201488%2C%2069%2C%2052%2C%2042%2C%201337%2C%20228%2C%2025&sni=hy2.lso#Подписка #LSO© Hy2: 8
+hysteria2://hy2@hy2.about.lso:443?security=tls&obfs=salamander&obfs-password=hy2&insecure=0&mport=67%2C%201488%2C%2069%2C%2052%2C%2042%2C%201337%2C%20228%2C%2025&sni=hy2.lso#Подписка #LSO© Hy2: 12
 vless://vmess@vmess.about.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=vmess.about.lso#Подписка #LSO© Vmess: 0
 vless://tg@tg.lso:443?encryption=none&security=tls&sni=tg.lso&type=tcp&headerType=none#Подписка #LSO© ТГ КАНАЛ: @LSOVPN
 vless://support@support.lso:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=support.lso#ТЕХПОДДЕРЖКА #LSO©: t.me/Kepichka_Miside
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.13.69:8443?sni=se02.static-s3.org&fp=edge&alpn=h3#Sweden | se02.static-s3.org | HYSTERIA2 [#LSO - #LinSpisokObhod]
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@201.24.203.196:443?sni=ca-adapt.static-s3.org&fp=firefox&alpn=h3#Canada | ca-adapt.static-s3.org | HYSTERIA2 [#LSO - #LinSpisokObhod]
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@204.115.18.151:8443?sni=hk01.static-s3.org&fp=edge&alpn=h3#Hong Kong | hk01.static-s3.org | HYSTERIA2 [#LSO - #LinSpisokObhod]
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@217.60.149.150:443?sni=in-hy2.static-s3.org&fp=firefox&alpn=h3#India | in-hy2.static-s3.org | HYSTERIA2 [#LSO - #LinSpisokObhod]
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#The Netherlands | docs.blog-forme.ru | HYSTERIA2 [#LSO - #LinSpisokObhod]
 hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#France | www.microsoft.com | HYSTERIA2 [#LSO - #LinSpisokObhod]
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#Singapore | app.streamru30.net | HYSTERIA2 [#LSO - #LinSpisokObhod]
@@ -23,12 +27,12 @@ hysteria2://https://xship.2fa.cat@starlink-ft.251313.xyz:443?insecure=1&sni=www.
 hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&sni=www.cloudflare.com#Singapore | www.cloudflare.com | HYSTERIA2 [#LSO - #LinSpisokObhod]
 hysteria2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443/?insecure=1&sni=bing.com#Japan | bing.com | HYSTERIA2 [#LSO - #LinSpisokObhod]
 trojan://0e681470-6845-11f1-8364-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&amp;security=tls&amp;insecure=0&amp;host=usa.test3.net&amp;type=ws&amp;allowInsecure=0&amp;sni=usa.test3.net#unknown | news.microsoft.com | unknown [#LSO - #LinSpisokObhod]
-trojan://28e80a5f-3e1d-4943-b6fe-066dfb0849c0@aws-jp02v4.52pokemon66.cc:443?allowInsecure=1&sni=www.bing.com#unknown | www.bing.com | unknown [#LSO - #LinSpisokObhod]
+trojan://1e3b3ecf567f44d2b6e82116795ec598@94.103.91.22:9443?sni=ya.ru#Russia | ya.ru | unknown [#LSO - #LinSpisokObhod]
+trojan://28e80a5f-3e1d-4943-b6fe-066dfb0849c0@aws-jp02v4.52pokemon66.cc:443?security=tls&sni=www.bing.com#unknown | www.bing.com | unknown [#LSO - #LinSpisokObhod]
 trojan://2f1f7fbf-f37d-4275-c014-298a83f4e5a8@www.speedtest.net:80/?type=tcp&security=tls#unknown | www.speedtest.net | TCP [#LSO - #LinSpisokObhod]
 trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?sni=bing.com&allowInsecure=1&type=tcp&fp=chrome#unknown | bing.com | TCP [#LSO - #LinSpisokObhod]
 trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@pqhinet.lajichang.xyz:2053?sni=bing.com&allowInsecure=1&type=tcp&fp=chrome#unknown | bing.com | TCP [#LSO - #LinSpisokObhod]
-trojan://I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu@gr.itgyounes.ir:2053?security=reality&pbk=7-GODHruogeGteua83HspQvdhjyF_xkYe8EI9I4SUFA&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=83a5b0e2ee6cba3f#unknown | www.speedtest.net | TCP [#LSO - #LinSpisokObhod]
 trojan://I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu@tr.itgyounes.ir:2053?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&pbk=7-GODHruogeGteua83HspQvdhjyF_xkYe8EI9I4SUFA&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=83a5b0e2ee6cba3f#unknown | www.speedtest.net | TCP [#LSO - #LinSpisokObhod]
-trojan://Masir_Sefid@188.213.130.212:443?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=%2FzyKRb3NaP9Ee0j4&type=tcp&sni=store.steampowered.com&sid=6ced01fc4aa417#Switzerland | store.steampowered.com | TCP [#LSO - #LinSpisokObhod]
+trojan://d1a4cbb2943e4d27addae29bd449907a@195.54.161.249:9443?sni=apple.com#United Kingdom | apple.com | unknown [#LSO - #LinSpisokObhod]
 trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443/?type=tcp&security=tls&sni=Speedtest.net#The Netherlands | Speedtest.net | TCP [#LSO - #LinSpisokObhod]
 trojan://pu0149u56dhl4t43@shop.raadshop.bond:8447?extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F1d236330ba&pbk=XriFROPBSExFRv1woiPKt6tmBn1AW8UPSVnk6jqG1Rk&security=reality&sid=5200238f5ec02cd0&sni=dl.google.com&spx=%2Ff87520c3783261d&type=xhttp&x_padding_bytes=100-1000#unknown | dl.google.com | XHTTP [#LSO - #LinSpisokObhod]
